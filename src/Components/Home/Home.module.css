@@ -1,0 +1,52 @@
+img, svg{
+    width:250px;
+    height:250px;
+    display:block;
+    margin: 0 auto;
+    clip-path: circle(50% at 49% 50%);
+}
+
+.containerContent{
+    text-align: center;
+    color:white;
+    margin-top:30px;
+}
+
+.containerContent h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.line {
+    width: 120px;
+    height: 4px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.star {
+    font-size: 35px;
+    color: white;
+}
+
+.containerContent h1 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+h6{
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 60px;
+}
